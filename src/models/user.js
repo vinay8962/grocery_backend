@@ -16,8 +16,7 @@ const userSchema = new mongoose.Schema({
 });
 
 const customerSchema = new mongoose.Schema({
-  ...userSchema,
-  obj,
+  ...userSchema.obj,
   phone: {
     type: Number,
     required: true,
